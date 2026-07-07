@@ -14,7 +14,7 @@ Export the currently open supported Claude or ChatGPT web chat conversation to a
 
 - bundled exporter code only
 - no remote JavaScript
-- no backend
+- no Stack2030 backend
 - no analytics
 - no tracking
 - no third-party upload
@@ -27,3 +27,4 @@ https://stack2030.github.io/claude-and-chatgpt-web-chat-conversation-exporter-ch
 ## License
 
 MIT License.
+

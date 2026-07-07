@@ -34,7 +34,7 @@
 // - No Notion export.
 // - No Gmail compose.
 // - No Chrome extension UI.
-// - No backend conversion service.
+// - No Stack2030 backend conversion service.
 //
 
 async function setupChatGPTExporter() {
