@@ -14,3 +14,4 @@ Claude and ChatGPT Web Chat Conversation Exporter is a privacy-first browser ext
 
 The combined extension exists for users who intentionally want both Claude and ChatGPT export in one extension.
 
+
